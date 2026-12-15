@@ -4,7 +4,7 @@
 
 ## Result preview
 
-[Open the quick HTML preview](https://rydham-analytics-previews-0100.vercel.app/collateral-haircut-ladder/)
+[Open the standalone interactive demo](https://rydham-analytics-previews-0100.vercel.app/collateral-haircut-ladder/)
 
 ![Recognized collateral falls from $230.00M to $196.11M against a $200M requirement.](./preview.svg)
 
