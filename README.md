@@ -4,6 +4,8 @@
 
 ## Result preview
 
+[Open the quick HTML preview](https://rydham-analytics-previews-0100.vercel.app/collateral-haircut-ladder/)
+
 ![Recognized collateral falls from $230.00M to $196.11M against a $200M requirement.](./preview.svg)
 
 Excel model output preview, not a native screenshot. The combined stress turns a $30.00M surplus into a $3.89M shortfall.
