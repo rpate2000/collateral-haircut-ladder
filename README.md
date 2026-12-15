@@ -2,6 +2,12 @@
 
 **Decision:** Is the modeled USD 200M collateral requirement still covered after correlated mark shocks, extra haircuts, and an equity eligibility removal? Which issuer-pool caps make gross market value misleading?
 
+## Result preview
+
+![Recognized collateral falls from $230.00M to $196.11M against a $200M requirement.](./preview.svg)
+
+Excel model output preview, not a native screenshot. The combined stress turns a $30.00M surplus into a $3.89M shortfall.
+
 **[Open the formula-driven Excel workbook](Collateral-Haircut-Ladder.xlsx).** The Decision sheet’s six amber inputs govern observation day, collateral requirement, incremental haircut, risky-asset price shock, issuer cap, and equity exclusion. “What changed?” compares current values against frozen baseline controls, and the chart shows the gap between eligible and recognized value per issuer pool. Copy C5:C10 to B5:B10 to reset. A desktop spreadsheet engine must recalculate formulas after edits. If spreadsheet preview shows cached values, download the file to edit.
 
 | USD | Baseline | Higher haircut and price shock; equity excluded |

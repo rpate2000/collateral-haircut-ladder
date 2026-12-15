@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="473" viewBox="0 0 880 473" role="img" aria-labelledby="title desc">
+<title id="title">Collateral Haircut Ladder: What changed?</title>
+<desc id="desc">Illustrative Excel model result, not a screenshot. Under combined stress, recognized collateral falls from USD 230 million to USD 196.11 million against a USD 200 million requirement, turning a USD 30 million surplus into a USD 3.89 million shortfall.</desc>
+<rect x="1" y="1" width="878" height="471" rx="19" fill="#f7f5e8" stroke="#8d9976" stroke-width="2"/>
+<path d="M20 1h840a19 19 0 0 1 19 19v109H1V20A19 19 0 0 1 20 1Z" fill="#203719"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="32" y="36" font-size="19" fill="#f1e29a" font-weight="700" letter-spacing="1.4">EXCEL MODEL OUTPUT PREVIEW</text>
+  <text x="32" y="79" fill="#ffffff" font-size="37" font-weight="700">Collateral Haircut Ladder</text>
+  <text x="32" y="107" fill="#f1e29a" font-size="19">Synthetic positions · Day 119 · USD millions</text>
+  <text x="32" y="166" fill="#203719" font-size="26" font-weight="700">What changed?</text>
+  <text x="32" y="193" fill="#384932" font-size="17">Combined stress vs baseline, same $200M requirement and 23% issuer-pool cap.</text>
+  <rect x="32" y="216" width="816" height="165" rx="10" fill="#fffef7" stroke="#a3ad90"/>
+  <text x="48" y="245" fill="#203719" font-size="19" font-weight="700">Recognized collateral</text>
+  <text x="264" y="245" fill="#203719" font-size="18">Scale: $0M–$250M</text>
+  <text x="48" y="281" fill="#203719" font-size="18">Baseline</text>
+  <text x="48" y="319" fill="#203719" font-size="18">Stress</text>
+  <rect x="146" y="263" width="500" height="25" rx="4" fill="#ecebdc"/>
+  <rect x="146" y="301" width="500" height="25" rx="4" fill="#ecebdc"/>
+  <rect x="146" y="263" width="460" height="25" rx="4" fill="#58784c"/>
+  <rect x="146" y="301" width="392.22" height="25" rx="4" fill="#be883d"/>
+  <path d="M546 255v78" stroke="#203719" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="658" y="281" fill="#203719" font-size="20" font-weight="700">$230.00M</text>
+  <text x="658" y="319" fill="#203719" font-size="20" font-weight="700">$196.11M</text>
+  <text x="546" y="352" fill="#203719" font-size="17" text-anchor="middle">$200M requirement</text>
+  <text x="32" y="420" fill="#203719" font-size="24" font-weight="700">+$30.00M surplus → −$3.89M shortfall</text>
+  <text x="32" y="451" fill="#384932" font-size="17">Stress inputs: +8 percentage points of haircut, 15% risky-asset shock, equity excluded.</text>
+</g>
+</svg>
